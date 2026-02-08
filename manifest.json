@@ -1,0 +1,16 @@
+{
+  "short_name": "EDITH",
+  "name": "EDITH - AI Driving Assistant",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/8805/8805625.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#050505",
+  "background_color": "#050505",
+  "orientation": "portrait"
+}

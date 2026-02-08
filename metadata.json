@@ -1,0 +1,8 @@
+{
+  "name": "Copy of EDITH - Driving Assistant",
+  "description": "Enhanced Driving Intelligence for Travel & Human-assist. A voice-first car assistant using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
